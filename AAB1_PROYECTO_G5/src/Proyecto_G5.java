@@ -1,4 +1,17 @@
 import java.util.Scanner;
+/**
+ * Proyecto 4: "La administración de recursos económicos es una dificultad
+ * frecuente entre jóvenes y estudiantes universitarios. En muchos casos, las
+ * personas reciben ingresos de distintas fuentes y realizan gastos cotidianos
+ * sin información clara sobre cuánto dinero utilizan o pueden destinar al
+ * ahorro. Esto puede dificultar el cumplimiento de metas económicas, como
+ * adquirir materiales académicos, financiar formación o cubrir gastos
+ * personales. Se plantea una herramienta para organizar movimientos económicos
+ * y evaluar el cumplimiento de una meta de ahorro."
+ *
+ * @authors: Steven Chamba, Edison Granda, Jostyn Saquisari
+ * @version 1.0
+ */
 public class Proyecto_G5 {
     public static void main(String[] args) {
         Scanner tcl = new Scanner(System.in);
@@ -54,7 +67,7 @@ public class Proyecto_G5 {
                     System.out.println("Gasto: -$" + valor);
                 }
                 movimientos ++;
-                balance = Math.round((ingresos - gastos) * 100) / 100.0;
+                balance = ingresos - gastos;
                 System.out.println("Balance actual: $" + balance);
             } else {
                 System.out.println("Opcion invalida");
@@ -83,7 +96,7 @@ public class Proyecto_G5 {
         System.out.println("Otros gastos: $" + otros);
         System.out.println("Balance final: $" + balance);
         if (ingresos > 0) {
-            porcentaje = Math.round(gastos * 10000 / ingresos) / 100.0;
+            porcentaje = gastos * 100 / ingresos;
             System.out.println("Porcentaje gastado: " + porcentaje + "%");
         } else {
             System.out.println("Porcentaje: no aplica, sin ingresos");
