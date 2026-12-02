@@ -101,3 +101,41 @@ public class Proyecto_G5 {
         }
     }
 }
+/***
+ * run
+ * Hola, vamos a registrar tu ahorro del mes
+ * Ingresa tu meta mensual en dolares: 500
+ * 1. Ingreso  2. Gasto  3. Finalizar
+ * Elige una opcion: 1
+ * Ingresa el valor del movimiento: 300
+ * Ingreso: +$300.0
+ * Balance actual: $300.0
+ * 1. Ingreso
+ * 2. Gasto
+ * 3. Finalizar
+ * Elige una opcion: 2
+ * Ingresa el valor del movimiento: 24
+ * 1. Alimentacion  2. Transporte
+ * 3. Educacion     4. Otros gastos
+ * Elige una categoria: 3
+ * Gasto: -$24.0
+ * Balance actual: $276.0
+ * 1. Ingreso
+ * 2. Gasto
+ * 3. Finalizar
+ * Elige una opcion: 3
+ * ========== RESUMEN DEL MES ==========
+ * Cantidad de movimientos: 2
+ * Total de ingresos: $300.0
+ * Total de gastos: $24.0
+ * Alimentacion: $0.0
+ * Transporte: $0.0
+ * Educacion: $24.0
+ * Otros gastos: $0.0
+ * Balance final: $276.0
+ * Porcentaje gastado: 8.0%
+ * Ahorro disponible: $276.0
+ * Diferencia con la meta: $-224.0
+ * Meta pendiente. Faltan $224.0
+ * BUILD SUCCESSFUL (total time: 57 seconds)
+*/
